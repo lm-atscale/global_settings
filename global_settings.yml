@@ -1,7 +1,7 @@
 object_type: global_settings
 overrides:
     "aggregates.create.partition.hintedAggregate.enabled" : True
-    "soap.xpress.enabled" : True
+    "soap.xpress.enabled" : False
     "query.language.mdx.dimquery.result.limit" : 50
     "xmla.auth.token.enabled" : True
     "xmla.discover.properties.daxdialect": tabular
