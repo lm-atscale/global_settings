@@ -13,3 +13,7 @@ overrides:
     "connection.pool.user.minIdleConnections" : 0
     "aggregates.configuration.maximum_concurrent_materializations" : 8
     "aggregates.tableCache.enabled" : True
+    "secret.vault.enabled": "true"
+    "secret.vault.address": "http://vault:8200"
+    "secret.vault.kvSecretsEnginePath": "secret"
+    "secret.vault.token": "<paste the token here>"
