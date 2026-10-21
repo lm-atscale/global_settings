@@ -16,4 +16,4 @@ overrides:
     "secret.vault.enabled": "true"
     "secret.vault.address": "http://vault:8200"
     "secret.vault.kvSecretsEnginePath": "secret"
-    "secret.vault.token": "<paste the token here>"
+    "secret.vault.token": "<put the token here>"
