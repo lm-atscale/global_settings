@@ -13,3 +13,5 @@ overrides:
     "connection.pool.user.minIdleConnections" : 0
     "aggregates.configuration.maximum_concurrent_materializations" : 8
     "aggregates.tableCache.enabled" : True
+    "aggregates.creation.timeout": "6 hours"
+    "query.timeout": "2 hours"
