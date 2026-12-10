@@ -1,17 +1,16 @@
 object_type: global_settings
 overrides:
-    "aggregates.create.partition.hintedAggregate.enabled" : True
-    "soap.xpress.enabled" : True
-    "query.language.mdx.dimquery.result.limit" : 50
-    "xmla.auth.token.enabled" : True
-    "xmla.discover.properties.daxdialect": tabular1600
-    "xmla.cube.lastDataUpdate.enabled": True
-    "query.includeComments.general.queryId" : True
-    "query.includeComments.general.userId" : True
-    "aggregates.create.enabled" : True
-    "connection.pool.minIdleConnections" : 0
-    "connection.pool.user.minIdleConnections" : 0
-    "aggregates.configuration.maximum_concurrent_materializations" : 8
-    "aggregates.tableCache.enabled" : True
-    "aggregates.creation.timeout": "6 hours"
-    "query.timeout": "2 hours"
+  "aggregates.configuration.maximum_concurrent_materializations": 8
+  "aggregates.tableCache.enabled": true
+  "aggregates.creation.timeout": "6 hours"
+  "aggregates.invalid.removalAge": "30 days"
+  "tables.create.partitions.maximumEstimatedNumberOfPartitions": 1500
+  "connection.pool.maxTimeout": "7 hours"
+  "query.timeout": "2 hours"
+  "query.includeComments.general.userId": true
+  "query.includeComments.general.queryId": true
+  "query.language.mdx.dimquery.result.limit": 50
+  "soap.xpress.enabled": true
+  "xmla.auth.token.enabled": true
+  "xmla.cube.lastDataUpdate.enabled": true
+  "xmla.discover.properties.daxdialect": "tabular1600"
